@@ -1,0 +1,5 @@
+.DS_Store
+kml_output/
+.venv/
+**/__pycache__/
+.zed/
